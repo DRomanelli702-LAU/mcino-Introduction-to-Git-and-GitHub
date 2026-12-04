@@ -1,0 +1,5 @@
+git branch -vv
+
+* bug-fix-revert aad2112 [origin/bug-fix-revert] Revert "Update README.md with typographical bug fix"
+  bug-fix-typo   b91e24b Update README.md with typographical bug fix
+  main           b91e24b [origin/main: ahead 1] Update README.md with typographical bug fix
