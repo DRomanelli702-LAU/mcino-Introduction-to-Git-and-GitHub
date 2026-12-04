@@ -1,0 +1,8 @@
+curl -s https://api.github.com/repos/ibm-developer-skillsnetwork/mcino-Introduction-to-Git-and-GitHub/pulls/14128 | jq -r '.head.repo.clone_url' 
+
+"html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/14128",
+  "state": "open",
+    "html_url": "https://github.com/DRomanelli702-LAU",
+      "full_name": "DRomanelli702-LAU/mcino-Introduction-to-Git-and-GitHub",
+        "html_url": "https://github.com/DRomanelli702-LAU",
+      "html_url": "https://github.com/DRomanelli702-LAU/mcino-Introduction-to-Git-and-GitHub",
